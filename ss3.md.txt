@@ -1,0 +1,179 @@
+# BTVN SS03
+
+## Sự kiện Chào tân sinh viên - Khi ngân sách là bài toán nan giải
+
+### Phân tích tình huống
+
+Câu lạc bộ Kỹ năng được nhà trường cấp 10 triệu đồng để tổ chức sự kiện "Chào tân sinh viên". Tuy nhiên, các thành viên chủ chốt trong ban tổ chức lại có những ưu tiên khác nhau về cách sử dụng ngân sách:
+
+* Anh A (Trưởng ban Nội dung) muốn dùng 8 triệu đồng để mời một diễn giả nổi tiếng.
+* Chị B (Trưởng ban Đối ngoại) muốn chi 7 triệu đồng cho việc trang trí sân khấu, in ấn và quà tặng.
+* Bạn C (Thủ quỹ) muốn chỉ sử dụng 5 triệu đồng và giữ lại 5 triệu đồng làm quỹ dự phòng.
+* Bạn D (Trưởng ban Truyền thông) muốn chi khoảng 4 triệu đồng để chạy quảng cáo và thuê đội quay phim.
+
+Tổng nhu cầu chi tiêu lên đến gần 20 triệu đồng trong khi ngân sách thực tế chỉ có 10 triệu đồng. Đây là một tình huống xung đột điển hình có thể được giải quyết bằng 5 phương pháp trong ma trận TKI.
+
+---
+
+## 1. Kịch bản Cạnh tranh (Competing)
+
+### Cách giải quyết
+
+Trưởng nhóm quyết định lựa chọn một phương án duy nhất và yêu cầu mọi người thực hiện theo.
+
+Ví dụ:
+
+* Chọn đề xuất của Anh A.
+* Chi 8 triệu đồng để mời diễn giả nổi tiếng.
+* 2 triệu đồng còn lại dùng cho các chi phí khác.
+
+### Ưu điểm
+
+* Ra quyết định nhanh chóng.
+* Phù hợp khi thời gian gấp.
+
+### Nhược điểm
+
+* Các thành viên khác không hài lòng.
+* Dễ phát sinh mâu thuẫn trong tương lai.
+* Không tận dụng được các ý tưởng khác.
+
+### Đánh giá
+
+Phù hợp khi cần đưa ra quyết định khẩn cấp và không còn nhiều thời gian để thảo luận.
+
+---
+
+## 2. Kịch bản Né tránh (Avoiding)
+
+### Cách giải quyết
+
+Nhóm tạm dừng cuộc họp và chưa đưa ra quyết định cuối cùng.
+
+### Ưu điểm
+
+* Tránh được tranh cãi trực tiếp.
+* Giảm căng thẳng trong ngắn hạn.
+
+### Nhược điểm
+
+* Không giải quyết được vấn đề.
+* Có nguy cơ trễ hạn nộp kế hoạch.
+* Làm giảm hiệu quả hoạt động của nhóm.
+
+### Đánh giá
+
+Không phù hợp trong tình huống này vì thời gian nộp kế hoạch rất gấp.
+
+---
+
+## 3. Kịch bản Nhượng bộ (Accommodating)
+
+### Cách giải quyết
+
+Các thành viên chấp nhận ưu tiên một đề xuất cụ thể.
+
+Ví dụ:
+
+* Toàn bộ nhóm đồng ý thực hiện theo kế hoạch của Chị B.
+* 7 triệu đồng dành cho sân khấu, backdrop và quà tặng.
+* 3 triệu đồng còn lại dành cho các hoạt động khác.
+
+### Ưu điểm
+
+* Nhanh chóng đạt được sự thống nhất.
+* Hạn chế tranh cãi kéo dài.
+
+### Nhược điểm
+
+* Những thành viên khác phải hy sinh lợi ích của mình.
+* Có thể tạo cảm giác không công bằng.
+
+### Đánh giá
+
+Chỉ phù hợp khi một mục tiêu được xem là quan trọng hơn hẳn các mục tiêu còn lại.
+
+---
+
+## 4. Kịch bản Thỏa hiệp (Compromising)
+
+### Cách giải quyết
+
+Mỗi thành viên giảm bớt yêu cầu của mình để phù hợp với ngân sách.
+
+Ví dụ:
+
+| Thành viên | Đề xuất sau thỏa hiệp |
+| ---------- | --------------------- |
+| Anh A      | 3 triệu               |
+| Chị B      | 2 triệu               |
+| Bạn D      | 2 triệu               |
+| Bạn C      | 3 triệu dự phòng      |
+
+Tổng cộng: 10 triệu đồng.
+
+### Ưu điểm
+
+* Mọi người đều có lợi ích nhất định.
+* Dễ đạt được sự đồng thuận.
+* Tiết kiệm thời gian thảo luận.
+
+### Nhược điểm
+
+* Không ai đạt được mục tiêu như mong muốn ban đầu.
+* Chưa chắc là phương án tối ưu nhất.
+
+### Đánh giá
+
+Là giải pháp khá phù hợp khi ngân sách hạn chế và thời gian không còn nhiều.
+
+---
+
+## 5. Kịch bản Hợp tác (Collaborating)
+
+### Cách giải quyết
+
+Các thành viên cùng phân tích mục tiêu chung và tìm ra phương án tối ưu nhất.
+
+Ví dụ:
+
+* Mời cựu sinh viên thành công hoặc giảng viên có kinh nghiệm thay vì KOL nổi tiếng: 3 triệu đồng.
+* Thiết kế backdrop và quà tặng ở mức hợp lý: 2 triệu đồng.
+* Chạy quảng cáo và truyền thông sự kiện: 3 triệu đồng.
+* Dành 2 triệu đồng cho quỹ dự phòng.
+
+Tổng cộng: 10 triệu đồng.
+
+### Ưu điểm
+
+* Đáp ứng được nhu cầu của tất cả các bên.
+* Tạo sự đồng thuận cao.
+* Nâng cao tinh thần làm việc nhóm.
+* Mang lại giải pháp hiệu quả và bền vững.
+
+### Nhược điểm
+
+* Cần nhiều thời gian thảo luận hơn.
+* Đòi hỏi các thành viên phải hợp tác và lắng nghe nhau.
+
+### Đánh giá
+
+Đây là phương pháp hiệu quả nhất trong tình huống này.
+
+---
+
+# Phương pháp phù hợp nhất
+
+Theo nhóm, phương pháp **Hợp tác (Collaborating)** là phù hợp nhất.
+
+### Lý do
+
+1. Mục tiêu chung của nhóm là tổ chức thành công sự kiện chào tân sinh viên.
+2. Mỗi thành viên đều có những ý tưởng và mục tiêu hợp lý cần được xem xét.
+3. Phương pháp hợp tác giúp kết hợp các điểm mạnh của từng đề xuất.
+4. Tạo ra giải pháp cùng có lợi thay vì có người thắng và người thua.
+5. Giúp duy trì mối quan hệ tốt đẹp giữa các thành viên trong câu lạc bộ.
+
+## Kết luận
+
+Trong tình huống ngân sách hạn chế nhưng yêu cầu tổ chức sự kiện chất lượng, phương pháp Hợp tác (Collaborating) là lựa chọn phù hợp nhất. Cách tiếp cận này giúp các thành viên cùng hướng tới mục tiêu chung, tận dụng được ý tưởng của tất cả mọi người và đạt được hiệu quả cao nhất cho sự kiện.
